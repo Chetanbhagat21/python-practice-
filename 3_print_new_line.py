@@ -1,0 +1,1 @@
+print("i love to play cricket \n since from my childhood")
